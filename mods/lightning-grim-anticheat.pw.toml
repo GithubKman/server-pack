@@ -1,0 +1,13 @@
+name = "Lightning Grim Anticheat"
+filename = "grimac-fabric-2.3.73-49742a9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yeJMtJfW/versions/57Z2lBR1/grimac-fabric-2.3.73-49742a9.jar"
+hash-format = "sha512"
+hash = "95c502e73e8c3f6693ae730bd96bdb280e4300dd177572fc5046e59174802343e00328fefe328aa9e1243b598453aa27e12aa14d66bb20fe16b6be9c256a76fd"
+
+[update]
+[update.modrinth]
+mod-id = "yeJMtJfW"
+version = "57Z2lBR1"
