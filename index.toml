@@ -79,3 +79,7 @@ metafile = true
 file = "mods/slumber.pw.toml"
 hash = "fabf3dbf6c00a57c519cb4359fbcc7fa73be6bf1477004472917263f21b7197e"
 metafile = true
+
+[[files]]
+file = "readme.md"
+hash = "073953ecdabb697f34c329be58418245722089c9fc62fffc7477a4552c0cab86"
