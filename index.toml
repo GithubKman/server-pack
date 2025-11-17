@@ -6,8 +6,18 @@ hash = "ddc96b08f1a32a08edd9b8e34257b9a37ea9b3836ae4371e26f54c4ade4fe3f1"
 metafile = true
 
 [[files]]
+file = "mods/anti-xray.pw.toml"
+hash = "e1dc1bb8a3537b9c5b41cbc6fa97f19729d6c9ab602810da0b192c5fc84eba7e"
+metafile = true
+
+[[files]]
 file = "mods/async.pw.toml"
 hash = "cd8f4196eb132f2a1ebb8098c311f2f9ebf60b850d8afedfd4eb8893a8a4e412"
+metafile = true
+
+[[files]]
+file = "mods/bluemap.pw.toml"
+hash = "24737d4ec343e590df0fb597f52bd792557300b659b828492bfd51d63c1fe52d"
 metafile = true
 
 [[files]]
@@ -61,6 +71,11 @@ hash = "78eb7a4883effdbab78ff513fba684e62783bad2ef54b1aeef0fe584af490c67"
 metafile = true
 
 [[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "70d7b2bca719eca2b3a1447228b868abdc633c38121652d49f4e34380c44339d"
+metafile = true
+
+[[files]]
 file = "mods/noisiumforked.pw.toml"
 hash = "a3b275726e1953dd46c5ef4637d2ab82500c9b58be1c25325a704a9423c5deba"
 metafile = true
@@ -71,8 +86,18 @@ hash = "936e9028071f4e49ecd551aadab4c161f9a7143764b4cc89f8077296bd8645a6"
 metafile = true
 
 [[files]]
+file = "mods/seedguard.pw.toml"
+hash = "d574929c48ee577c63e3dd7629b2f68a26f396d36af96306022edf793e4b7195"
+metafile = true
+
+[[files]]
 file = "mods/servercore.pw.toml"
 hash = "a112d883056e0934ca5f7d8718f5a2c5cf9d6d63ecb7e91754ba9dcee7bb799e"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "cdde1ed66709cde0656be902a1109532f255fd1526991acebe91116a4ab399df"
 metafile = true
 
 [[files]]
@@ -81,5 +106,10 @@ hash = "fabf3dbf6c00a57c519cb4359fbcc7fa73be6bf1477004472917263f21b7197e"
 metafile = true
 
 [[files]]
+file = "mods/tab-was-taken.pw.toml"
+hash = "d7d140bb060b8ecc0b8f54a8e394499f6a061621fcc42e16e6f3d390adedabd0"
+metafile = true
+
+[[files]]
 file = "readme.md"
-hash = "073953ecdabb697f34c329be58418245722089c9fc62fffc7477a4552c0cab86"
+hash = "8cc75f5d78c0ff4d46f3ec12ac5367d37b9fd6eece977d72ab0ed3bc744b14c6"

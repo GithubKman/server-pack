@@ -1,12 +1,12 @@
 name = "Server Pack"
 author = "Kman"
-version = "0.0.1"
+version = "0.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b323a58b95c095e2b479735957fec899f726ae15f43fd8af461f8fe3f4bbfa24"
+hash = "e6bb76083c7dfed49ddec8c7b9c43c230baff2aaff5f9231a3623b762f14cd95"
 
 [versions]
 fabric = "0.18.0"

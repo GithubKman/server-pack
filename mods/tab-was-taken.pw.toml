@@ -1,0 +1,13 @@
+name = "TAB"
+filename = "TAB v5.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gG7VFbG0/versions/njaHNTiW/TAB%20v5.3.2.jar"
+hash-format = "sha512"
+hash = "335af6ca31dfc2a78d81c9d01e6c29a10464e1d760c753b1aea01d387e9dd33ea05f89f2b1831d93a12117cd013dd19b165898d315aa38675622633c09386e2a"
+
+[update]
+[update.modrinth]
+mod-id = "gG7VFbG0"
+version = "njaHNTiW"
