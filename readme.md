@@ -4,11 +4,12 @@ This is a lightweight, server-only modpack for minecraft
 ## Overview
 This modpack is designed specifically for servers, focusing on improved performance, stability, and administration quality-of-life.  
 All included mods are server-side only and do not require players to install anything.
-### This modpack is server-only, because it contains mods like GrimAC which are useless singleplayer.
+This modpack is **server-only**, because it contains mods like GrimAC which are useless in singleplayer.
+
 ---
 
 ## Features
-Describe the major benefits and goals of your modpack here. Example:
+This modpack will improve performance a lot and give a lot more freedom for each player to load more chunks and have larger farms
 
 - Performance improvements
 - Reduced lag spikes
@@ -19,6 +20,13 @@ Describe the major benefits and goals of your modpack here. Example:
 - Grim Anti Cheat
 
 ---
+
+## Basic Benchmarks
+| Benchmark | Vanilla | Modded |
+| --------- | ------- | ------ |
+| 60s tick sprint TPS | 323 | 824 |
+| 256 x 256 chunky CPS | 100 | 235 |
+| 256 x 256 chunky Time (S) | 10 | 4 |
 
 ## Included Mods
 
