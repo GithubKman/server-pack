@@ -1,13 +1,13 @@
 name = "Helpful Commands"
-filename = "helpfulcommands-3.4.2-1.21.10.jar"
+filename = "helpful_commands-fabric-4.0.0-alpha.3-1.21.11.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lIRUH8gT/versions/QmX5oXIe/helpfulcommands-3.4.2-1.21.10.jar"
+url = "https://cdn.modrinth.com/data/lIRUH8gT/versions/hvlpvbWd/helpful_commands-fabric-4.0.0-alpha.3-1.21.11.jar"
 hash-format = "sha512"
-hash = "77bad0beade67061784764514fba47a1624256926ee282530a503ba78669331c1b807ef75c927847146b1718bf271871b83848266321e89b2e04901c20a817c3"
+hash = "192a79bf2fb8ab5182bc0f38a9c0c285a7f03629f91fa2e99c97dfe308c34da32597a6749269df7bdfac54c872a18d944607b7b86bd7967ac4327b41632163e3"
 
 [update]
 [update.modrinth]
 mod-id = "lIRUH8gT"
-version = "QmX5oXIe"
+version = "hvlpvbWd"
